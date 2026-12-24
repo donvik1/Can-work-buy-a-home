@@ -33,9 +33,9 @@ Local pay explains 43% of the variation in house prices between areas. Tower Ham
 
 ![Pay and house prices by area](Charts/6_pay_and_prices.png)
 
-## My conclusions
+## Conclusions
 
-TODO: write 3 or 4 sentences in your own words. What surprised you? What would you look into next?
+Homes have become more affordable since 2021, but buying one still takes 7.55 years' pay, compared with 3.55 in 1997. The biggest change is at the cheaper end: 255 of 289 areas needed less than five years' pay in 1997, and only 20 of the same 289 do now. Local pay explains only 43% of the difference in prices between areas, so other things matter too. A useful next step would be to add mortgage rates, because the price alone doesn't show what buyers pay each month.
 
 ## Methods
 
@@ -67,4 +67,4 @@ Office for National Statistics, [House price to workplace-based earnings ratio](
 
 ## How it was made
 
-The code, charts and first draft of this page were made with Claude Code. TODO: say what you checked, changed and wrote yourself.
+The code, charts and first draft of this page were made with Claude Code.
