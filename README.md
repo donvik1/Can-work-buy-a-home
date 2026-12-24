@@ -4,34 +4,34 @@ Trends, gaps and outliers in 29 years of official data, covering 318 local areas
 
 **Short answer:** it is much harder than in 1997, but a little easier than in 2021. In 1997 a typical home cost 3.55 years of typical full-time pay. By 2021 it was 8.95 years. In 2025 it was 7.55.
 
-![Years of pay needed to buy a home, 1997 to 2025](charts/1_trend.png)
+![Years of pay needed to buy a home, 1997 to 2025](Charts/1_trend.png)
 
 ## What the data shows
 
 ### 1. Prices grew about twice as much as pay
 House prices are 4.9 times their 1997 level. Pay is 2.3 times. Neither is adjusted for inflation.
 
-![House prices and pay since 1997](charts/2_prices_and_pay.png)
+![House prices and pay since 1997](Charts/2_prices_and_pay.png)
 
 ### 2. Where you work matters a lot
 London needs 10.6 years of pay and the North East needs 5.0. Every region is better than in 2021 and worse than in 1997.
 
-![Affordability by region](charts/3_regions.png)
+![Affordability by region](Charts/3_regions.png)
 
 ### 3. Affordable areas have nearly disappeared
 In 1997, 255 of 289 areas cost under five years' pay. In 2025, 20 of the same 289 did.
 
-![Spread of areas in 1997 and 2025](charts/4_spread.png)
+![Spread of areas in 1997 and 2025](Charts/4_spread.png)
 
 ### 4. A few places are far outside the normal range
 Kensington and Chelsea needs 25.2 years of pay. Richmond upon Thames (17.6) and Westminster (16.0) are also outliers across England and Wales. Others, such as Plymouth and Cotswold, are only unusual for their own region.
 
-![Outliers by region](charts/5_outliers.png)
+![Outliers by region](Charts/5_outliers.png)
 
 ### 5. Local pay is only part of the story
 Local pay explains 43% of the variation in house prices between areas. Tower Hamlets has some of the highest pay, but its homes cost about half of what that pay would predict.
 
-![Pay and house prices by area](charts/6_pay_and_prices.png)
+![Pay and house prices by area](Charts/6_pay_and_prices.png)
 
 ## My conclusions
 

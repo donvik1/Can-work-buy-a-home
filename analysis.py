@@ -14,8 +14,8 @@ from matplotlib.ticker import FuncFormatter
 from scipy import stats
 
 ROOT = Path(__file__).parent
-SOURCE = ROOT / "data" / "ons_house_price_to_earnings.xlsx"
-CHARTS = ROOT / "charts"
+SOURCE = ROOT / "Data" / "ons_house_price_to_earnings.xlsx"
+CHARTS = ROOT / "Charts"
 FIRST, PEAK, LAST = 1997, 2021, 2025
 YEARS = list(range(FIRST, LAST + 1))
 
